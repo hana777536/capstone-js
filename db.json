@@ -1,0 +1,14 @@
+{
+    "users": [
+        {
+            "id":1,
+            "fullName": "Hana Krasniqi",
+            "email":"test@test.com",
+            "password":"test123"
+
+        }
+    ],
+    "properties":[
+        
+    ]
+}
